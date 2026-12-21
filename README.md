@@ -50,7 +50,7 @@ Built with the `Fluent2-CY26SU11` theme, the report contains **2 pages** and **1
 | **4) Transaction Volume Trend** | Trend of transactions over time (monthly) | Line or Area Chart | `Transactions by Month = CALCULATE(COUNT(CombinedBankingDataset[TransactionID]), ALLEXCEPT(CombinedBankingDataset, CombinedBankingDataset[TransactionDate].[Month]))` |
 | **5) Customer Location Distribution** | Customer distribution across geographic locations | Filled Map / Column Chart | `Axis: City or Region or Address, Values: DISTINCTCOUNT(CombinedBankingDataset[CustomerID])` |
 
-### Page 2 :
+### Page 2 : <img width="777" height="442" alt="page_2_KPI" src="https://github.com/user-attachments/assets/555b081a-e19e-4cd3-826d-2d699c85a6b2" />
 
 
 ## 📁 Repository Structure
