@@ -37,6 +37,9 @@ Built with the `Fluent2-CY26SU11` theme, the report contains **2 pages** and **1
 | **5) Total Balance by Account Type** | Aggregate balances per account type | Clustered Bar / Column | `Axis: AccountType, Values: Total Balance = SUM(CombinedBankingDataset[Balance])` |
 | **6) Inactive Accounts (last 90 days)** | Accounts with no transactions within the past 90 days | Clustered Bar / Table | `Inactive Accounts = CALCULATE(DISTINCTCOUNT(CombinedBankingDataset[Account_AccountID]), FILTER(VALUES(CombinedBankingDataset[Account_AccountID]), CALCULATE(MAX(CombinedBankingDataset[TransactionDate])) < TODAY()-90))` |
 
+### Page 1 : <img width="772" height="432" alt="page_1 KPI" src="https://github.com/user-attachments/assets/b49b1de0-9595-4377-9e33-be02a8cc81aa" />
+
+
 ### Page 2: Customer & Account Demographics *(5 visuals)*
 
 | KPI | Description | Visual | DAX / Calculated Column Example |
@@ -47,6 +50,7 @@ Built with the `Fluent2-CY26SU11` theme, the report contains **2 pages** and **1
 | **4) Transaction Volume Trend** | Trend of transactions over time (monthly) | Line or Area Chart | `Transactions by Month = CALCULATE(COUNT(CombinedBankingDataset[TransactionID]), ALLEXCEPT(CombinedBankingDataset, CombinedBankingDataset[TransactionDate].[Month]))` |
 | **5) Customer Location Distribution** | Customer distribution across geographic locations | Filled Map / Column Chart | `Axis: City or Region or Address, Values: DISTINCTCOUNT(CombinedBankingDataset[CustomerID])` |
 
+### Page 2 :
 
 
 ## 📁 Repository Structure
